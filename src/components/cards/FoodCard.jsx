@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import CartButton from "./CartButton";
 
 const FoodCard = ({ food }) => {
   const { id, title, foodImg, category, price } = food;
@@ -24,7 +25,7 @@ const FoodCard = ({ food }) => {
             View Details
           </Link>
 
-          <button className="btn btn-primary">Add to Cart</button>
+          <CartButton food={food}></CartButton>
         </div>
       </div>
     </div>
